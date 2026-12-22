@@ -1,0 +1,11 @@
+data/
+*.csv
+*.zip
+.env
+.env.*
+*.key
+*.pem
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+node_modules/
